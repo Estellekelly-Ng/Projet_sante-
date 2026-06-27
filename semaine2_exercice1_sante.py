@@ -1,7 +1,7 @@
 # AKEINI ACADEMI - Prijet Sante public
 # Semaine 2 - Exercice 1 : Fiche Patient CHU Brazaville
 # Votre nom : Estelle Kelly Nguefang
-#date : 
+#date : 27 JUIN 2026
 
 # --- SECTION 1: VARIABLES DU PATIENT
 print ('=============================================')

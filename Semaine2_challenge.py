@@ -3,7 +3,7 @@
 
 # SECTION 1 : declaration des variables
 # H1 Hopital District Kinkala
-k_nom                  = 'Hopital District Kinkala'
+k_nom                  = 'HD Kinkala'
 k_budget_trimestre     = 12_500_000
 k_consultations_ext    = 1_847
 k_hospitalisation      = 312
@@ -14,7 +14,7 @@ K_medecins_permanant   = 3
 k_population_desservie = 85_000
 
 # H2 CMS de Vindza
-v_nom                  = 'CMS de Vindza'
+v_nom                  = 'CMS Vindza'
 v_budget_trimestre     = 6_800_000
 v_consultations_ext    = 923
 v_hospitalisation      = 87
@@ -25,7 +25,7 @@ v_medecins_permanant   = 1
 v_population_desservie = 42_000
 
 # H3 hopitalcde Kindamba
-ki_nom                  = 'Hopital de Kindamba'
+ki_nom                  = 'H Kindamba'
 ki_budget_trimestre     = 9_200_000
 ki_consultations_ext    = 1_234
 ki_hospitalisation      = 201
@@ -95,31 +95,37 @@ cout_recrutement_total = (
 budget_total = k_budget_trimestre + v_budget_trimestre + ki_budget_trimestre
  
 if budget_total >= cout_recrutement_total:
-    budget_statut = 'OUI, budget suffisant'
+    budget_statut = 'OUI, budget suffisant pour embaucher les medecins manquants'
 else:
-    budget_statut = 'NON, budget insuffisant'
+    budget_statut = 'NON, budget insuffisant pour embaucher les medecins manquants'
 
 # PRESENTATION
-print('=*60')
-print('---rapport comparatif des trois hopitaux du departement du Pool---')
-print('Date : 8 janvier 2026')
-print('=*60')
-
-print(f'{'VARIABLES':<28} {k_nom:>10,} {v_nom:>10,} {ki_nom:>10}')
-print(f'{'Budget'} {k_budget_trimestre:>10} {v_budget_trimestre:>10} {ki_budget_trimestre:>10}')
-print(f'{'Consultation externe:<28}'} {k_consultations_ext:>10} {v_consultations_ext} {ki_consultations_ext}')
-print(f'{'Hospitalisation:<28}'} {k_hospitalisation::>10} {v_hospitalisation:>10} {ki_hospitalisation:>10}')
-print(f'{'Deces hospitalier'} {k_deces_hospitaliers:>10} {v_deces_hospitaliers:>10} {ki_deces_hospitaliers:>10}')
-print(f'{'Lits totaux'} {k_lits_totaux:>10} {v_lits_totaux:>10} {ki_lits_totaux:>10}')
-print(f'{'Lits occupes'} {k_lits_occupes:>10} {v_lits_occupes:>10} {ki_lits_occupes:>10}')
-print(f'{'Medecins permanents'} {ki_medecins_permanant:>10} {v_medecins_permanant:>10} {ki_medecins_permanant:>10}')
-print(f'{'Population'} {k_population_desservie:>10} {v_population_desservie:>10} {ki_population_desservie:>10}')
-print('-*60')
+print('=' *80)
+print('---RAPPORT COMPARATIF — 3 HOPITAUX DU DEPARTEMENT DU POOL---')
+print('Date      : 8 janvier 2026')
+print('Demandeur : Dr. ELENGA Pascal')
+print('=' * 80)
+print(f'{'VARIABLES':<32} {k_nom:>14} {v_nom:>14} {ki_nom:>14}')
+print(f'{'Budget':<32} {k_budget_trimestre:>14} {v_budget_trimestre:>14} {ki_budget_trimestre:>14}')
+print(f'{'Consultation externe':<32} {k_consultations_ext:>14} {v_consultations_ext:>14} {ki_consultations_ext:>14}')
+print(f'{'Hospitalisation':<32} {k_hospitalisation:>14} {v_hospitalisation:>14} {ki_hospitalisation:>14}')
+print(f'{'Deces hospitalier':<32} {k_deces_hospitaliers:>14} {v_deces_hospitaliers:>14} {ki_deces_hospitaliers:>14}')
+print(f'{'Lits totaux':<32} {k_lits_totaux:>14} {v_lits_totaux:>14} {ki_lits_totaux:>14}')
+print(f'{'Lits occupes':<32} {k_lits_occupes:>14} {v_lits_occupes:>14} {ki_lits_occupes:>14}')
+print(f'{'Medecins permanents':<32} {ki_medecins_permanant:>14} {v_medecins_permanant:>14} {ki_medecins_permanant:>14}')
+print(f'{'Population':<32} {k_population_desservie:>14} {v_population_desservie:>14} {ki_population_desservie:>14}')
+print('-' * 80)
 print('KPIs')
-print(f'{'Cout moyen/patient (en FCFA)'} {k_cout_moyen:>10} {v_cout_moyen:>10} {ki_cout_moyen:>10}')
-print(f'{'Taux occupation lit (%)'} {ki_taux_occupation:>10} {v_taux_occupation:>10} {ki_taux_occupation:>10}')
-print(f'{'Densite medicale'} {k_densite:>10} {v_densite:>10} {ki_densite:>10}')
-print(f'{'Taux de mortalite (%)'} {k_mortalite:>10} {v_mortalite:>10} {ki_mortalite:>10}')
-print('-*60')
-print('---STATUT---')
-print(f'{'statut'} {statut_k_mortalite:>10} {statut_v_mortalite:>10} {statut_ki_mortalite:>10}')
+print(f'{'Cout moyen/patient (FCFA)':<32} {k_cout_moyen:>14} {v_cout_moyen:>14} {ki_cout_moyen:>14}')
+print(f'{'Taux occupation lit (%)':<32} {k_taux_occupation:>14} {v_taux_occupation:>14} {ki_taux_occupation:>14}')
+print(f'{'Densite medicale':<32} {k_densite:>14} {v_densite:>14} {ki_densite:>14}')
+print(f'{'Taux de mortalite (%)':<32} {k_mortalite:>14} {v_mortalite:>14} {ki_mortalite:>14}')
+print('-' * 80)
+print('STATUT')
+print(f'{'Hopital District Kinkala :'} {statut_k_mortalite}')
+print(f'{'CMS de Vindza            :'} {statut_v_mortalite}')
+print(f'{'hopital de Kindamba      :'} {statut_ki_mortalite}')
+print('=' * 80)
+print('BUDET TOTAL :', budget_total, 'FCFA')
+print('CONCLUSION  :', budget_statut)
+print('=' * 80)

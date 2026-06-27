@@ -3,7 +3,7 @@
 # Semaine 2 - Exercice 2 KPIs Sanitairezs OMS
 # ======================================================
 # ---- données brutes----
-budget_fcfa          = (87_450_000) #underscore pour lisibilité des grands nombres
+budget_fcfa          = 87_450_000 #underscore pour lisibilité des grands nombres
 nb_consultations_ext = 4823
 nb_hospitalisations  = 1247
 nb_deces             = 18
