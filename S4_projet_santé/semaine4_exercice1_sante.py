@@ -50,6 +50,12 @@ for i in range(1, nb_districts + 1):
     total_confirmes = total_confirmes + confirmes
     total_deces = total_deces + deces
     total_actifs = total_actifs + cas_actifs
+    
+    # on affiche les resultats de ce district
+    print(' Alerte :', alerte)
+    print(' Actifs :', cas_actifs)
+    print(' Letalite :', round(letalite, 1), '%')
+    print()
 
 # on affiche les resultats
 print('=======================================')
